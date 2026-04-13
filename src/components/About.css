@@ -1,0 +1,28 @@
+.about {
+  text-align: center;
+  padding: 40px;
+}
+
+.about h1 {
+  color: #7c83fd;
+}
+
+.about p {
+  margin-top: 10px;
+}
+
+.about ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.about li {
+  margin: 10px 0;
+  background: #ffffff;
+  display: inline-block;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 5px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
